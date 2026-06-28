@@ -1,0 +1,1 @@
+"""LibScope event type definitions."""
